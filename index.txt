@@ -1,0 +1,20 @@
+1. What is Java?
+- Java is a Object Oriented Programming Language.
+
+2. What is JVM?
+- JVM stands for Java Virtual Machine.
+
+3. What are OOPs concepts in java?
+- OOPs stands for Object Oriented Programming
+- It includes Class, Object, Inheritance, Polymorphism, Encapsulation, Abstraction.
+
+4. What are main methods in java?
+- The main methods in java are public static void main(String[] args)
+ - public = Accesible from anywhere
+ - static = can run without creating Object
+ - void   = does not return any value
+ - main   = starting point of java Program
+ - String[] args = stores command line arguments.
+
+ 5. What is a Methos in java?
+ - A method is a block of code used to perform a specific task.
